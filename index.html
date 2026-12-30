@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>夏威夷家族行程</title>
+<meta name="claude:search" content="手機版的夏威夷旅遊行程分享頁，依茂宜島、大島、歐胡島分組列出每天的行程和吃飯選項。每天附路線示意地圖，另有一月天氣區塊和整趟行程的總覽表，餐廳附 Google 評分。可查看航班、住宿地址與 Google 地圖連結、租車資訊和訂票提醒。白底、圓角卡片的簡潔版面，像訂房網站的行程頁。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--card:light-dark(#ffffff,#1e1e1e);--ink:light-dark(#222222,#f2f2f2);--soft:light-dark(#6a6a6a,#a8a8a8);--line:light-dark(#ebebeb,#2e2e2e);--fill:light-dark(#f7f7f7,#1a1a1a);--acc:#ff385c;
+--maui:#ff385c;--big:#e07912;--oahu:#00a699}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Inter","Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--ink)}
+header{max-width:720px;margin:0 auto;padding:28px max(4vw,20px) 16px}
+h1{font-size:clamp(30px,8vw,40px);line-height:1.1;margin:0;font-weight:800;letter-spacing:-.01em}
+header p{margin:6px 0 0;color:var(--soft)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chips span{border:1px solid var(--line);border-radius:99px;padding:6px 12px;font-size:14px}
+.chips i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:4px;padding:6px max(4vw,12px);overflow-x:auto;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+nav a{flex:none;color:var(--soft);text-decoration:none;padding:10px 14px;font-weight:600;font-size:15px;min-height:44px;display:flex;align-items:center;border-bottom:2px solid transparent}
+nav a:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:8px}
+nav a.on{color:var(--ink);border-bottom-color:var(--ink)}
+main{max-width:720px;margin:0 auto;padding:0 max(4vw,20px) 40px}
+section{padding-top:32px}
+h2{font-size:clamp(24px,6.5vw,30px);line-height:1.15;margin:0 0 2px;font-weight:800}
+h2 small{font-size:.6em;color:var(--soft);font-weight:600;margin-left:8px}
+.sub{color:var(--soft);margin:0 0 16px;font-size:15px}
+.base{border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:16px;display:grid;gap:2px;font-size:15px;box-shadow:0 6px 16px rgba(0,0,0,.06)}
+.base b{font-size:17px}
+.base .k{font-size:13px;font-weight:700;color:var(--c)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-top:8px;padding:0 18px;border-radius:10px;background:var(--acc);color:#fff!important;font-weight:700;text-decoration:none;justify-self:start}
+.day{display:grid;grid-template-columns:54px minmax(0,1fr);gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
+.day.today{background:var(--fill);border-radius:16px;padding-inline:12px}
+.d{line-height:1.1}
+.d b{display:block;font-size:20px;font-weight:800}
+.d span{font-size:13px;color:var(--soft)}
+.day ul{margin:0;padding-left:1.1em;font-weight:600}
+.day li{margin:2px 0}
+.fl{font-size:15px;color:var(--soft);margin-top:6px}
+.fl b{color:var(--ink)}
+.eat{margin-top:12px;display:flex;gap:10px;overflow-x:auto;padding-bottom:4px;scroll-snap-type:x mandatory}
+.eat div{flex:0 0 auto;width:min(200px,70%);scroll-snap-align:start;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:14px}
+.eat a{font-weight:700;font-size:15px}
+.eat span{color:var(--soft)}
+.et{margin-top:14px;font-size:13px;font-weight:700;color:var(--soft)}
+.eat{margin-top:6px}
+.note{margin-top:10px;font-size:14px;color:var(--soft)}
+.tag{display:inline-block;font-size:12px;font-weight:700;color:var(--ink);background:var(--fill);border-radius:6px;padding:1px 7px;margin-right:6px}
+.note.fix .tag{color:#fff;background:var(--acc)}
+.todo{list-style:none;padding:0;margin:0}
+.todo li{padding:14px 0;border-bottom:1px solid var(--line)}
+.todo li b{display:block}
+.todo small{color:var(--soft);font-size:15px}
+.maps{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+footer{color:var(--soft);font-size:14px;text-align:center;padding:24px 16px 40px;border-top:1px solid var(--line)}
+.rt{margin-top:14px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.rt svg{display:block;width:100%;height:auto;background:light-dark(#eef7fb,#14232a)}
+.rt svg .land{fill:light-dark(#ffffff,#2a2a2a);stroke:light-dark(#cfd8dc,#444);stroke-width:1}
+.rt svg .ln{fill:none;stroke:var(--acc);stroke-width:2.5;stroke-dasharray:6 5;stroke-linecap:round}
+.rt svg .pt{fill:var(--acc);stroke:#fff;stroke-width:2}
+.rt svg .home{fill:var(--ink);stroke:#fff;stroke-width:2}
+.rt svg text{fill:#fff;font:700 11px Inter,sans-serif;text-anchor:middle;dominant-baseline:central}
+.rt ol{margin:0;padding:10px 14px 4px;list-style:none;font-size:14px;display:grid;gap:4px}
+.rt li{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:8px;align-items:baseline}
+.rt li i{font-style:normal;font-weight:700;width:20px;height:20px;border-radius:50%;background:var(--acc);color:#fff;font-size:12px;display:inline-flex;align-items:center;justify-content:center}
+.rt li.h i{background:var(--ink);color:var(--bg)}
+.rt li span{color:var(--soft);white-space:nowrap;font-size:13px}
+.rt p{margin:0;padding:2px 14px 0;font-size:13px;color:var(--soft)}
+.rt .btn{margin:8px 14px 14px}
+.wx{display:grid;gap:2px}
+.wr{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:4px 12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}
+.wr b{font-size:15px}
+.wr small{grid-column:1/-1;color:var(--soft);font-size:14px}
+.bar{position:relative;height:26px;background:var(--fill);border-radius:99px}
+.bar div{position:absolute;top:0;bottom:0;border-radius:99px;background:linear-gradient(90deg,#4aa3df,#ffb02e);display:flex;justify-content:space-between;align-items:center;padding:0 8px;color:#fff;font-size:13px;font-weight:700;min-width:5.5em}
+.scale{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);padding-left:calc(min(9em,40%) + 12px)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:16px}
+.facts div{border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.facts b{display:block;font-size:20px;font-weight:800}
+.facts span{color:var(--soft);font-size:14px}
+.ov{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
+.ov table{width:100%;border-collapse:collapse;font-size:14px}
+.ov th{text-align:left;font-size:13px;color:var(--soft);font-weight:600;background:var(--fill);padding:8px 10px}
+.ov td{padding:9px 10px;border-top:1px solid var(--line);vertical-align:top}
+.ov td:first-child{font-weight:700;white-space:nowrap}
+.ov td small{display:block;color:var(--soft);font-size:13px}
+.ov a{text-decoration:none}
+.ov .is{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.ov .is i{width:8px;height:8px;border-radius:50%;flex:none}
+.ch{display:inline-block;color:#fff;font-size:12px;font-weight:700;border-radius:6px;padding:0 6px;margin-right:6px;vertical-align:1px}
+.eat em{font-style:normal;font-weight:700;font-size:13px;color:#b25e00;display:block}
+.fl2{font-style:normal;display:inline-flex;width:18px;height:18px;border-radius:4px;background:#e07912;color:#fff;font-size:11px;align-items:center;justify-content:center;margin-right:5px;vertical-align:1px}
+.rt svg .fd{fill:#e07912;stroke:#fff;stroke-width:1.5}
+.rt svg .ft{font-size:9px}
+.wh{display:flex;align-items:center;gap:8px;font-size:17px;margin:18px 0 0}
+.wh i{width:10px;height:10px;border-radius:50%}
+.todo li.hot{background:light-dark(#fff1f3,#2e1418);border:1px solid #ff385c;border-radius:14px;padding:14px;margin-bottom:10px}
+.todo li.ok b{text-decoration:line-through;color:var(--soft)}
+.todo label{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start;cursor:pointer}
+.todo input{width:24px;height:24px;margin:2px 0 0;accent-color:#ff385c}
+.todo small{display:block}
+.when{display:inline-block;margin:4px 0 2px;background:#ff385c;color:#fff;font-weight:800;font-size:16px;border-radius:8px;padding:3px 10px}
+#tdc{margin-left:6px;font-weight:700;color:var(--ink)}
+.todo .maps{margin-left:38px}
+.mapw{position:relative}
+.rt svg{touch-action:none;cursor:grab;aspect-ratio:4/3}
+.rt svg text{font-size:11px}
+.rt svg .ft{font-size:9px}
+.zb{position:absolute;right:8px;top:8px;display:flex;flex-direction:column;gap:6px}
+.zb button{width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:700 20px/1 Inter,sans-serif;box-shadow:0 2px 6px rgba(0,0,0,.12);cursor:pointer}
+.zb button:focus-visible{outline:2px solid var(--ink)}
+.wxl{margin-top:10px;font-size:14px;display:grid;gap:2px;background:var(--fill);border-radius:10px;padding:8px 10px}
+.wxl b{font-size:13px;color:var(--soft)}
+.wh small{font-size:13px;color:var(--soft);font-weight:600}
+.fl2.sp{background:#7b3fc4;border-radius:50%}
+.rt svg .spp{fill:#7b3fc4;stroke:#fff;stroke-width:1.5}
+</style>
+</head>
+<body>
+<header><h1>夏威夷家族行程</h1><p>2027 年 1 月 4 日 – 17 日・3 座島・13 晚</p><div class="chips"><span><i style="background:var(--maui)"></i>茂宜島 1/6–8</span><span><i style="background:var(--big)"></i>大島 1/9–12</span><span><i style="background:var(--oahu)"></i>歐胡島 1/13–16</span></div></header>
+<nav id="nav">
+<a href="#overview">總覽</a><a href="#maui">茂宜島</a><a href="#big-island">大島</a><a href="#oahu">歐胡島</a><a href="#weather">天氣</a><a href="#flights">航班</a><a href="#todo">要訂的</a>
+</nav>
+<main>
+<section id="overview">
+<h2>總覽</h2>
+<p class="sub">點日期可跳到當天</p>
+<div class="ov"><table><thead><tr><th>日期</th><th>島</th><th>行程</th><th>住</th></tr></thead><tbody id="ovb"></tbody></table></div>
+</section>
+<section id="start">
+<h2>出發</h2>
+<p class="sub">兩組人在 1/6 茂宜島會合。每天卡片下方有「吃什麼」，點店名可開 Google 地圖；營業時間出發前請再確認。</p>
+<div id="pre"></div>
+</section>
+<div id="islands"></div>
+<section id="weather">
+<h2>天氣</h2>
+<p class="sub">上面是預報，下面是一月的平常天氣（約略平均值）。</p>
+<h3 class="wh">每日預報 <small id="fcu"></small></h3><div class="ov"><table><thead><tr><th>日期</th><th>地點</th><th>溫度</th><th>天氣</th></tr></thead><tbody id="fcb"></tbody></table></div>
+<p class="sub" style="margin-top:8px">預報每天更新一次，越接近出發越準。16 天以後的是「長期趨勢」，只能參考。</p>
+<h3 class="wh">一月平常天氣</h3>
+<div class="wx" id="wx"></div>
+<div class="facts">
+<div><b>約 24°C</b><span>海水溫度，浮潛可以，怕冷帶防寒衣</span></div>
+<div><b>7:05 / 6:05</b><span>日出、日落大約時間</span></div>
+<div><b>帶外套</b><span>哈雷阿卡拉日出、冒納凱亞要羽絨衣、帽子、手套</span></div>
+<div><b>帶雨具</b><span>哈納、火山公園常下雨，一月也是歐胡島雨季</span></div>
+</div>
+</section>
+<section id="flights">
+<h2>所有航班</h2>
+<p class="sub">時間為當地時間</p>
+<div id="fl"></div>
+</section>
+<section id="todo">
+<h2>要訂的、要注意的</h2>
+<p class="sub">打勾會記在這支手機上。<b>紅色</b>是要在指定時間準時去搶的。<span id="tdc"></span></p>
+<ul class="todo" id="td"></ul>
+</section>
+</main>
+<footer>行程如有更動會更新這一頁</footer>
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const map=a=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(a);
+const wk=['日','一','二','三','四','五','六'];
+const wd=d=>wk[new Date(2027,0,d).getDay()];
+// eat: [店名, 地圖搜尋字串, 說明]
+const geo={"maui": {"p": "M368.8 146.2 379.9 169.4 377.3 190.8 368.1 207.8 355.7 211.3 345.3 226.6 331.8 226.7 304.6 240.8 286.6 240.4 276.5 239.3 267.3 239.9 242.2 251.6 226.6 260.0 217.7 264.1 205.6 260.8 200.9 260.3 192.6 258.0 186.1 260.0 164.9 260.8 150.9 247.5 149.4 242.0 142.8 234.7 147.1 231.1 147.3 221.4 143.4 186.0 139.4 176.3 139.6 165.4 136.4 156.5 134.4 154.8 130.9 151.4 125.7 148.3 117.7 148.5 110.6 151.8 107.8 159.3 101.5 160.4 94.1 156.1 87.0 150.9 76.1 148.9 65.3 142.0 58.1 142.7 51.6 133.7 39.7 120.9 25.7 102.5 25.0 90.7 20.1 84.3 22.0 73.4 25.2 58.2 29.7 45.5 34.9 37.2 41.3 36.5 45.5 31.8 45.8 27.7 50.3 24.5 55.0 25.0 60.4 25.5 64.7 24.3 66.4 21.8 69.3 21.5 73.5 24.1 77.7 29.3 82.7 30.2 90.6 34.6 97.3 37.2 99.7 44.1 105.5 45.8 107.0 53.0 107.0 59.3 113.9 65.7 118.4 72.6 122.0 81.0 127.7 90.4 136.6 89.7 142.2 83.1 151.8 83.2 159.3 82.0 174.0 81.2 179.6 79.9 195.7 68.1 203.6 65.2 211.2 64.3 219.8 64.4 228.0 65.8 234.7 68.6 236.9 68.8 238.6 69.3 240.0 70.4 241.3 72.5 247.6 70.4 255.7 75.6 258.2 81.8 261.5 84.8 265.6 89.1 270.6 95.4 279.6 101.6 286.2 108.1 286.9 112.8 292.8 113.3 295.3 113.3 297.1 110.4 303.7 115.6 306.5 122.8 309.7 127.1 327.0 129.6 344.0 138.0 368.8 146.2Z", "lo0": -156.736, "la1": 21.0727, "c": 0.934783, "s": 537.264, "H": 286}, "big": {"p": "M362.1 235.8 378.1 242.8 384.5 248.4 387.9 255.1 387.0 263.7 383.2 268.7 369.6 285.1 356.3 290.1 337.2 308.7 324.3 312.4 323.8 316.1 313.0 318.8 303.8 325.7 285.7 331.1 270.6 335.5 257.9 332.3 250.6 332.1 244.0 334.2 237.0 338.7 227.6 345.3 222.0 352.1 215.8 353.1 211.1 355.3 204.4 359.6 200.1 362.9 184.7 371.7 180.2 373.2 167.1 385.9 164.8 391.1 165.3 402.7 159.7 408.7 150.2 418.1 145.3 431.5 140.9 436.4 135.4 441.0 128.3 447.4 125.7 445.7 125.9 438.8 119.4 433.6 107.3 427.1 92.9 418.3 85.3 413.1 72.7 409.7 67.0 408.0 65.2 402.2 63.1 396.3 59.2 395.1 56.7 386.5 54.4 372.9 57.8 356.8 64.7 310.3 64.2 302.2 60.1 294.8 56.5 284.7 51.5 269.4 49.3 263.2 46.4 259.3 43.4 252.7 44.1 245.7 40.6 239.1 38.9 231.7 35.6 222.8 30.4 214.9 25.8 211.3 19.3 203.5 12.1 183.2 15.1 174.1 18.5 166.6 25.0 160.8 31.2 156.6 34.0 153.4 35.6 147.3 39.9 143.8 52.5 139.1 58.6 128.5 61.6 124.8 68.4 112.7 75.2 105.1 79.8 104.9 82.0 94.9 83.3 90.7 81.2 84.5 76.1 79.7 65.6 63.5 61.3 49.5 60.6 38.2 60.6 27.8 66.3 16.5 70.3 12.9 81.2 12.8 100.8 17.4 109.2 19.1 110.9 20.7 111.9 23.1 112.3 26.2 117.2 34.3 128.7 39.0 136.3 43.4 141.6 49.7 148.9 53.0 155.0 57.8 162.0 56.0 172.8 56.7 183.7 61.0 204.9 68.3 231.6 82.2 267.0 104.9 281.2 114.2 296.9 130.2 305.6 141.8 305.8 154.4 305.3 171.2 306.1 184.4 314.5 184.1 326.3 178.5 334.9 184.6 338.9 191.3 337.9 205.1 341.8 213.6 347.0 221.5 362.1 235.8Z", "lo0": -156.1002, "la1": 20.3034, "c": 0.942147, "s": 320.159, "H": 460}, "oahu": {"p": "M344.0 240.3 350.0 249.7 362.2 257.8 373.9 264.1 377.5 267.8 370.9 275.4 357.0 288.2 351.6 294.2 345.5 296.1 343.6 292.4 344.0 286.8 339.2 282.6 324.2 286.5 312.0 287.9 301.8 293.1 294.5 299.1 285.6 299.3 281.5 297.3 278.7 292.0 274.4 285.4 255.8 277.5 246.6 272.9 240.6 263.9 238.3 258.2 238.3 252.5 234.3 254.5 226.9 261.7 232.5 268.3 209.0 270.0 209.5 267.2 212.7 265.2 208.3 261.5 199.4 261.8 199.1 255.7 197.5 250.9 198.8 246.8 197.2 242.8 203.3 240.0 209.0 237.2 215.1 233.7 217.5 228.4 210.7 223.1 205.1 220.6 201.2 218.0 198.6 220.5 196.5 228.2 191.7 225.7 187.3 220.4 184.1 216.7 184.4 224.8 188.0 234.2 185.1 236.2 172.7 225.5 167.9 221.4 171.8 231.1 181.0 241.0 187.8 246.7 193.1 251.2 190.1 260.5 180.0 264.8 166.6 267.1 145.9 271.7 135.4 272.9 126.2 275.5 123.7 274.5 121.1 272.1 114.5 268.6 109.4 248.3 103.5 232.0 95.9 222.7 90.8 214.5 80.3 209.2 77.6 192.9 74.1 184.4 64.1 175.8 58.0 171.7 51.3 161.1 51.0 148.6 50.4 131.2 46.6 125.8 22.5 105.4 26.1 103.4 46.4 99.6 70.3 98.2 86.1 99.2 95.4 98.9 102.5 97.0 111.2 99.0 113.1 91.7 115.8 88.1 125.9 82.2 137.8 73.0 142.3 69.0 141.5 65.5 145.5 58.8 150.8 47.4 159.4 40.1 171.1 29.2 189.0 24.2 196.3 24.6 200.3 27.1 203.6 30.8 207.2 35.8 216.4 43.5 216.7 49.9 221.6 52.4 221.9 57.7 226.7 63.0 224.1 73.9 231.3 84.1 238.9 91.5 242.5 102.0 248.5 105.4 250.1 109.0 251.6 115.9 255.9 114.8 261.6 116.9 265.8 121.9 271.1 130.3 271.2 139.6 271.2 144.1 266.7 144.0 263.8 147.6 264.9 157.8 266.1 164.3 268.0 174.4 273.2 176.1 280.1 179.0 285.3 186.0 289.7 193.7 298.2 196.7 299.3 201.1 305.0 203.3 308.7 198.8 314.1 191.2 305.6 185.4 306.5 178.6 312.6 175.8 326.4 177.6 333.4 175.7 334.9 180.1 326.7 188.5 325.0 199.5 326.1 208.0 335.4 213.8 342.6 221.2 344.6 226.4 342.0 233.4 344.0 240.3Z", "lo0": -158.3189, "la1": 21.7498, "c": 0.930533, "s": 603.936, "H": 324}};
+const H=[20.7357,-156.4535],K=[19.5935,-155.9707],O=[21.2747,-157.8225];
+const routes={
+ 6:{i:'maui',s:[['OGG 機場',20.8986,-156.4305,''],['Costco Kahului 補貨',20.8838,-156.4544,'約 5 分'],['Kihei 住處',...H,'約 25 分',1],['Kamaole III 海灘看夕陽',20.7105,-156.4462,'約 5 分']]},
+ 7:{i:'maui',s:[['Kihei 住處',...H,'',1],['哈雷阿卡拉山頂',20.7097,-156.2533,'約 1.5 小時'],['Kula 早午餐',20.7783,-156.3083,'約 45 分'],['The Shops at Wailea 逛街',20.6869,-156.4403,'約 50 分'],['Kihei 住處',...H,'約 15 分',1]],n:'「月亮灣」不確定是哪裡，還沒放進地圖。'},
+ 8:{i:'maui',s:[['Kihei 住處',...H,'',1],['Paia 小鎮',20.9097,-156.37,'約 30 分'],['Keanae 半島',20.8613,-156.1456,'約 1.5 小時'],['Hana 小鎮',20.7575,-155.9903,'約 1 小時'],['Kihei 住處',...H,'約 3 小時',1]],n:'沿途停靠點多，整天約 10 小時以上，早點出發。'},
+ 9:{i:'big',s:[['KOA 機場',19.7388,-156.0456,''],['冒納凱亞遊客中心',19.761,-155.4563,'約 1.5 小時'],['冒納凱亞山頂',19.8207,-155.4681,'約 30 分'],['Kona 住處',...K,'約 2 小時',1]],n:'上山頂的路需要四輪傳動車，一般租車合約通常不允許開上去；可以只到遊客中心看星星，或參加上山團。'},
+ 10:{i:'big',s:[['Kona 住處',...K,'',1],['Honokohau 港（潛水船）',19.6705,-156.0247,'約 25 分'],['Kona 市區',19.64,-155.9969,'約 15 分'],['Greenwell 咖啡莊園',19.511,-155.9204,'約 25 分'],['Manta 浮潛出發港（依店家）',19.5617,-155.964,'約 20 分'],['Kona 住處',...K,'約 5 分',1]],n:'潛水 7:45 前要到港口報到；家人可以先睡晚一點再去市區和咖啡莊園。'},
+ 11:{i:'big',s:[['Kona 住處',...K,'',1],['Kealakekua Bay 浮潛',19.4767,-155.918,'約 25 分'],['南岬 South Point',18.9111,-155.681,'約 1.5 小時'],['Punaluu 黑沙灘',19.1361,-155.5047,'約 45 分'],['Kona 住處',...K,'約 2 小時',1]]},
+ 12:{i:'big',s:[['Kona 住處',...K,'',1],['火山國家公園',19.4295,-155.2573,'約 2.5 小時'],['Kona 住處',...K,'約 2.5 小時',1]]},
+ 13:{i:'oahu',s:[['HNL 機場',21.3187,-157.9225,''],['Ala Moana Center',21.2911,-157.8435,'約 20 分'],['Don Quijote',21.2937,-157.8388,'約 5 分'],['Honolulu 住處',...O,'約 15 分',1],['Royal Hawaiian Center、International Market Place',21.2793,-157.8297,'走路約 15 分']]},
+ 14:{i:'oahu',s:[['Honolulu 住處',...O,'',1],['恐龍灣 Hanauma Bay 浮潛（家人）',21.269,-157.6938,'約 25 分'],['Hawaii Kai 午餐',21.2833,-157.7143,'約 5 分'],['Honolulu 住處',...O,'約 25 分',1]],n:'Angel 上午在威基基潛水，地點看潛水店；家人去恐龍灣，下午會合。'},
+ 15:{i:'oahu',s:[['Honolulu 住處',...O,'',1],['Giovanni’s 蒜味蝦',21.6773,-157.9487,'約 1 小時 15 分'],['玻里尼西亞文化中心',21.6393,-157.9197,'約 10 分'],['Honolulu 住處',...O,'約 1 小時 15 分',1]],n:'文化中心中午才開，可以睡晚一點再出發。'},
+ 16:{i:'oahu',s:[['Honolulu 住處',...O,'',1],['威基基海龜浮潛（集合點看店家）',21.2766,-157.8277,'約 10 分'],['Waikele Premium Outlets',21.4023,-158.0068,'約 30 分'],['Honolulu 住處',...O,'約 30 分',1]]},
+ 17:{i:'oahu',s:[['Honolulu 住處',...O,'',1],['HNL 機場',21.3187,-157.9225,'約 25 分']]}
+};
+const ll=a=>a[1]+','+a[2];
+const dir=st=>{const u=new URLSearchParams({api:'1',origin:ll(st[0]),destination:ll(st[st.length-1]),travelmode:'driving'});const w=st.slice(1,-1);if(w.length)u.set('waypoints',w.map(ll).join('|'));return 'https://www.google.com/maps/dir/?'+u};
+const route=(d,food,shop)=>{const r=routes[d];if(!r)return'';const g=geo[r.i];const pr=(la,lo)=>[+((lo-g.lo0)*g.c*g.s).toFixed(2),+((g.la1-la)*g.s).toFixed(2)];
+ let n=0;const num=r.s.map(a=>a[4]?'H':++n);
+ const P=[];const mk=(x,y,h)=>{P.push([x,y]);return `<g class="mk" transform="translate(${x} ${y})">${h}</g>`};
+ const seen={};const pts=r.s.map((a,i)=>{const k=a[1]+','+a[2];if(seen[k])return'';seen[k]=1;const[x,y]=pr(a[1],a[2]);return mk(x,y,a[4]?`<rect class="home" x="-8" y="-8" width="16" height="16" rx="4"/><text>家</text>`:`<circle class="pt" r="10"/><text>${num[i]}</text>`)}).join('');
+ const sp=(shop||[]).map((f,i)=>{if(!f[5])return'';const[x,y]=pr(f[5],f[6]);return mk(x,y,`<rect class="spp" x="-7" y="-7" width="14" height="14" rx="7"/><text class="ft">${'abcdefgh'[i]}</text>`)}).join('');
+ const fp=(food||[]).map((f,i)=>{if(!f[5])return'';const[x,y]=pr(f[5],f[6]);return mk(x,y,`<rect class="fd" x="-7" y="-7" width="14" height="14" rx="3"/><text class="ft">${'ABCDEFGH'[i]}</text>`)}).join('');
+ const xs=P.map(p=>p[0]),ys=P.map(p=>p[1]);let x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
+ let w=Math.max(x1-x0,30)*1.25+20,h=Math.max(y1-y0,30)*1.25+20;const ar=0.75;if(h<w*ar)h=w*ar;else w=h/ar;
+ const cx=(x0+x1)/2,cy=(y0+y1)/2;const vb=[cx-w/2,cy-h/2,w,h].map(v=>+v.toFixed(2));
+ return `<div class="rt"><div class="mapw"><svg viewBox="${vb.join(' ')}" data-vb="${vb.join(' ')}" role="img" aria-label="1/${d} 路線示意圖"><path class="land" d="${g.p}"/><polyline class="ln" points="${r.s.map(a=>pr(a[1],a[2]).join(',')).join(' ')}"/>${sp}${fp}${pts}</svg><div class="zb"><button type="button" data-z="0.6" aria-label="放大">＋</button><button type="button" data-z="1.6" aria-label="縮小">－</button><button type="button" data-z="0" aria-label="回到原本範圍">⟲</button></div></div><ol>${r.s.map((a,i)=>`<li class="${a[4]?'h':''}"><i>${a[4]?'家':num[i]}</i><b>${esc(a[0])}</b><span>${esc(a[3])}</span></li>`).join('')}</ol><p>紅點是行程、黑色是住處、橘色是餐廳、紫色是購物。可以按＋放大、用手指拖曳。虛線只表示順序，不是實際道路；車程為約略時間。${r.n?esc(r.n):''}</p><a class="btn" href="${dir(r.s)}" target="_blank" rel="noopener">在 Google 地圖看這天的路線</a></div>`};
+const VB=svg=>{const a=svg.getAttribute('viewBox').split(' ').map(Number);return {x:a[0],y:a[1],width:a[2],height:a[3]}};
+const fitMk=svg=>{const v=VB(svg);const k=v.width/(svg.clientWidth||360);svg.querySelectorAll('.mk').forEach(m=>{const t=m.getAttribute('transform').replace(/ scale\([^)]*\)/,'');m.setAttribute('transform',t+` scale(${k.toFixed(3)})`)});svg.querySelector('.ln').style.strokeWidth=2.5*k;svg.querySelector('.land').style.strokeWidth=k};
+const setVb=(svg,x,y,w,h)=>{svg.setAttribute('viewBox',[x,y,w,h].map(v=>v.toFixed(2)).join(' '));fitMk(svg)};
+const wxd=[
+ ['茂宜島','var(--maui)',[['Kihei','住處',18,27,'晴朗乾燥，最舒服'],['哈雷阿卡拉山頂','1/7 日出',0,8,'日出前最冷，風大體感會低於 0°C'],['哈納','1/8',19,26,'東邊潮濕，常有短暫陣雨']]],
+ ['大島','var(--big)',[['Kona','住處',19,27,'早上晴，午後容易起雲'],['冒納凱亞山頂','1/9',-3,5,'可能結冰或下雪，偶爾封路'],['火山國家公園','1/12',9,19,'海拔高、常下雨起霧']]],
+ ['歐胡島','var(--oahu)',[['Honolulu','住處',19,27,'偶有短暫陣雨，很快就停']]]
+];
+/*FC*/const fc={"u": "12/29", "d": {"6": [["Kihei", 18, 26, 4, "多雲"]], "7": [["哈雷阿卡拉山頂", 0, 8, 49, "可能有小雨"], ["Kihei", 19, 27, 4, "晴時多雲"]], "8": [["Kihei", 18, 26, 1, "晴時多雲"]], "9": [["Kona", 20, 26, 3, "多雲"], ["冒納凱亞遊客中心", 9, 16, 0, "陰"]], "10": [["Kona", 19, 26, 2, "多雲"]], "11": [["Kona", 20, 26, 2, "晴時多雲"]], "12": [["火山國家公園", 12, 19, 37, "可能有小雨"]], "13": [["Honolulu", 20, 23, 19, "晴時多雲"]], "14": [["Honolulu（長期趨勢）", 19, 22, null, "大致晴"]], "15": [["Honolulu（長期趨勢）", 20, 23, null, "大致晴"]], "16": [["Honolulu（長期趨勢）", 19, 22, null, "可能有陣雨"]], "17": [["Honolulu（長期趨勢）", 20, 23, null, "可能有陣雨"]]}};/*FC_END*/
+const pc=t=>((t+5)/35*100).toFixed(1);
+const pre=[{d:4,items:['台北松山 TSA → 東京羽田 HND（台灣出發組）'],note:'1/5 表上沒有列，應是在東京。'}];
+const islands=[
+ {id:'maui',name:'茂宜島',en:'Maui',c:'var(--maui)',stay:'Kihei',addr:'99 Walaka Street, Kihei, HI 96753',car:'FOX 租車',
+  days:[
+  {d:6,shop:[['Costco Kahului','Costco Wholesale Kahului','水、零食、夏威夷豆，比觀光區便宜',4.6,5956,20.8871,-156.4508],['Queen Ka’ahumanu Center','Queen Kaahumanu Center Kahului','機場旁的商場',4.2,3564,20.8873,-156.4752]],items:['抵達茂宜島，取車',['Costco Kahului 補貨（水、早餐、零食）','購物'],'傍晚 6 點看夕陽'],fl:'<b>台灣組</b>：HND → HNL 9:15a 抵達，HNL → OGG 1:54p 抵達<br><b>西雅圖組</b>：SEA → OGG 12:35p 抵達',
+   eat:[['Tin Roof Maui','Tin Roof Maui Kahului','機場旁，蒜味麵、麻糬雞，只能外帶',4.6,3433,20.885,-156.4537],['Coconuts Fish Cafe','Coconuts Fish Cafe Azeka Kihei','晚餐：魚塔可，輕鬆不用訂位',4.6,3069,20.7501,-156.4552],['Paia Fish Market（Kihei）','Paia Fish Market 1913 S Kihei Rd','魚堡、魚塔可，離住處近',4.7,4343,20.732,-156.452],['Cafe O’Lei Kihei','Cafe O\'Lei Kihei','晚餐：在地食材，建議訂位',4.4,2399,20.719,-156.4465],['Monkeypod Kitchen Wailea','Monkeypod Kitchen Wailea','披薩、雞尾酒，氣氛好',4.5,7943,20.6884,-156.431]]},
+  {d:7,shop:[['Ali’i Kula Lavender','Alii Kula Lavender Farm','下山順路，薰衣草茶、乳液',4.4,1965,20.7333,-156.3198],['Surfing Goat Dairy','Surfing Goat Dairy Kula','羊奶起司、羊奶皂',4.5,1599,20.8067,-156.3652],['The Shops at Wailea','The Shops at Wailea','精品和度假服飾',4.5,3256,20.6869,-156.4403],['Kihei Kalama Village','Kihei Kalama Village','住處旁的小市集，T 恤、手作小物',4.4,1766,20.7319,-156.4519]],items:['哈雷阿卡拉國家公園日出（約 7a）','月亮灣',['The Shops at Wailea','購物']],note:'日出要預約入園票。從 Kihei 出發約凌晨 4 點就要上路。山頂接近 0 度，要帶厚外套。',
+   eat:[['Kula Lodge','Kula Lodge Restaurant','下山順路的早午餐，看得到山谷',4.2,1633,20.7783,-156.3083],['Kihei Caffe','Kihei Caffe','回 Kihei 的早午餐，在地人很多',4.4,5819,20.7313,-156.4518],['Ululani’s Hawaiian Shave Ice','Ululani\'s Hawaiian Shave Ice Kihei','下午來一碗剉冰',4.8,2196],['Monkeypod Kitchen Wailea','Monkeypod Kitchen Wailea','逛完 Wailea 吃晚餐',4.5,7943,20.6884,-156.431]]},
+  {d:8,shop:[['Hasegawa General Store','Hasegawa General Store Hana','Hana 百年雜貨店，買 Hana 紀念 T 恤',4.4,454,20.7506,-155.9866]],items:['哈納之路 Road to Hana'],
+   eat:[['Paia Fish Market','Paia Fish Market Restaurant Paia','出發點 Paia，魚堡、魚塔可',4.6,5712,20.9159,-156.3813],['Cafe Mambo','Cafe Mambo Paia','Paia 的早午餐',4.5,1182,20.9154,-156.3806],['Aunty Sandy’s Banana Bread','Aunty Sandy\'s Banana Bread Keanae','半路 Keanae 的香蕉麵包，必吃',4.7,2159,20.8632,-156.1473],['Hana Farms','Hana Farms Roadside Stand','Hana 前的農場小店，午餐披薩',4.7,1966,20.7821,-156.0205],['Mama’s Fish House','Mama\'s Fish House Paia','回程晚餐，茂宜島最有名的海鮮餐廳，要很早訂位',4.8,12268,20.929,-156.367]]}
+ ]},
+ {id:'big-island',name:'大島',en:'Big Island',c:'var(--big)',stay:'Kona',addr:'76-6191 Ali‘i Drive, D, Kailua-Kona, HI 96740',car:'SIXT 租車',
+  days:[
+  {d:9,shop:[['Costco Kona','Costco Wholesale Kailua-Kona','補貨、夏威夷豆',null,null,19.685,-156.0164],['Kona Commons','Kona Commons Shopping Center','Target、Ross 都在這裡',null,null,19.6499,-156.0045]],items:['飛往大島，取車','冒納凱亞火山＋天文台'],fl:'OGG → KOA 10:36a – 11:15a',
+   eat:[['Da Poke Shack','Da Poke Shack Kona','午餐：生魚丼 poke，外帶上山',4.6,2730,19.6079,-155.9772],['Broke Da Mouth Grindz','Broke Da Mouth Grindz Kona','在地 plate lunch，份量大',4.5,3052,19.6486,-156.0004],['Kona Brewing Co.','Kona Brewing Co Kailua-Kona','下山後的晚餐，啤酒和披薩',4.5,4621,19.6431,-155.9975],['Costco Kona','Costco Kona','上山前補熱飲和晚餐，山上沒有餐廳']]},
+  {d:10,shop:[['Kona Inn Shopping Village','Kona Inn Shopping Village','Ali’i Drive 海邊小店，紀念品、夏威夷衫',4.3,1929,19.6379,-155.9934],['Mountain Thunder Coffee','Mountain Thunder Coffee Plantation','可娜咖啡豆，可以參觀',4.7,1093,19.7023,-155.9444]],items:[['Angel：Kona Honu Divers 上午兩潛（7:45–12:45，暫定）','潛水'],'家人：Kona 市區、咖啡莊園吃吃喝喝',['傍晚約 4:30 集合：Manta 夜間浮潛（Angel＋爸爸）','浮潛']],note:'潛水和 manta 都還沒訂。潛完到 manta 中間有幾小時休息。',
+   eat:[['Island Lava Java','Island Lava Java Kailua-Kona','早午餐，看海',4.4,3796,19.6349,-155.99],['Greenwell Farms','Greenwell Farms','可娜咖啡莊園，免費參觀試喝',4.8,2820,19.511,-155.9204],['Umekes','Umekes Fish Market Bar and Grill Kona','午餐：在地 poke 和夏威夷菜',4.4,6652,19.644,-155.9991],['Big Island Grill','Big Island Grill Kailua-Kona','在地家常菜，loco moco',4.5,2397,19.6402,-155.9922],['Kona Coffee & Tea','Kona Coffee and Tea Kailua-Kona','咖啡和甜點',4.6,1865,19.6451,-155.9946],['Huggo’s','Huggo\'s Kailua-Kona','manta 前早一點的晚餐，海邊座位',4.4,2064,19.6331,-155.99]]},
+  {d:11,shop:[['Ka’ū Coffee Mill','Kau Coffee Mill Pahala','黑沙灘附近，咖啡豆和夏威夷豆',4.4,235,19.2378,-155.4788]],items:[['Kealakekua Bay 浮潛','浮潛'],'南岬＋黑沙灘'],note:'建議：南岬、黑沙灘都在往火山公園的路上，可改成 1/11 Kealakekua＋吃吃喝喝，1/12 南岬 → 黑沙灘 → 火山公園，少開一趟長途。',
+   eat:[['The Coffee Shack','The Coffee Shack Captain Cook','早餐，看得到 Kealakekua 海灣',4.7,2672,19.4753,-155.8923],['Kaaloa’s Super J’s','Kaaloa\'s Super J\'s Captain Cook','道地夏威夷菜 laulau',4.9,1688,19.4536,-155.8799],['Punalu’u Bake Shop','Punaluu Bake Shop Naalehu','美國最南端的麵包店',4.6,5419,19.0613,-155.586],['Hana Hou Restaurant','Hana Hou Restaurant Naalehu','南邊少數的餐廳，午餐',4.4,1936,19.06,-155.586]]},
+  {d:12,shop:[['Volcano Art Center Gallery','Volcano Art Center Gallery','公園內，在地藝術家作品',4.6,186,19.4302,-155.2582],['Volcano Winery','Volcano Winery','火山葡萄酒、蜂蜜酒',null,null,19.4457,-155.2848]],items:['夏威夷火山國家公園'],
+   eat:[['Café Ono','Cafe Ono Volcano','花園裡的小咖啡館，午餐輕食',4.8,496,19.4354,-155.224],['Kilauea Lodge','Kilauea Lodge Restaurant','Volcano 村的餐廳',4.5,1090,19.4309,-155.2311],['The Rim','The Rim Volcano House','公園內，看得到火山口；評分普通，主要是景',3.9,1001,19.4286,-155.2584]]}
+ ]},
+ {id:'oahu',name:'歐胡島',en:'Oahu',c:'var(--oahu)',stay:'Honolulu（威基基東邊）',addr:'201 ʻŌhua Avenue, Unit 705 Tower 2, Honolulu, HI 96815',car:'SIXT 租車',
+  days:[
+  {d:13,shop:[['Ala Moana Center','Ala Moana Center','夏威夷最大的商場',null,null,21.2911,-157.8435],['Big Island Candies','Big Island Candies Ala Moana','手工巧克力餅乾，經典伴手禮',4.5,780,21.2912,-157.8432],['Don Quijote','Don Quijote Honolulu','日系超市，零食、伴手禮',4.3,8813,21.2937,-157.8388],['Walmart（Ke’eaumoku）','Walmart Keeaumoku Honolulu','夏威夷豆巧克力最便宜',4.1,16335,21.2946,-157.8424],['Royal Hawaiian Center','Royal Hawaiian Center','威基基主街上的商場',4.4,12809,21.2793,-157.8297],['International Market Place','International Market Place Waikiki','晚上逛，有餐廳和小店',4.4,10279,21.2782,-157.8263]],items:['飛往歐胡島，取車',['Ala Moana Center','購物'],['Don Quijote（日系超市、伴手禮）','購物'],['晚上：Royal Hawaiian Center、International Market Place','購物']],fl:'KOA → HNL 11:24a – 12:19p',
+   eat:[['Foodland Farms Ala Moana','Foodland Farms Ala Moana','Ala Moana 裡的超市，poke 很有名',4.5,6526,21.2924,-157.8467],['Marugame Udon','Marugame Udon Waikiki','晚餐：讚岐烏龍麵，排隊但很快',4.5,13612,21.2797,-157.8258],['Musubi Cafe Iyasume','Musubi Cafe Iyasume Waikiki Beach Walk','飯糰當宵夜或隔天早餐',4.5,519,21.279,-157.831],['Leonard’s Bakery','Leonard\'s Bakery Honolulu','馬拉薩達甜甜圈，離住處很近',4.6,13804,21.2849,-157.8133]]},
+  {d:14,shop:[['Honolulu Cookie Company','Honolulu Cookie Company Waikiki','鳳梨造型奶油酥餅',4.6,218,21.279,-157.831]],items:[['Angel：威基基上午潛水（暫定）','潛水'],['家人：恐龍灣 Hanauma Bay 浮潛','浮潛']],note:'潛水還沒訂。恐龍灣 1/14 的票在 1/12 早上 7 點開放，週一、週二休園。',
+   eat:[['Roy’s Hawaii Kai','Roy\'s Hawaii Kai','恐龍灣附近，夏威夷融合菜',4.6,1297,21.2833,-157.7143],['Liliha Bakery','Liliha Bakery Honolulu','早餐，招牌是 coco puff',4.6,4861,21.324,-157.858],['Helena’s Hawaiian Food','Helena\'s Hawaiian Food Honolulu','道地夏威夷菜，週二到週五才開',4.5,3712,21.3309,-157.8651],['Ono Seafood','Ono Seafood Kapahulu','在地人最愛的 poke，離住處近',4.6,2834,21.2811,-157.8139]]},
+  {d:15,shop:[['Hukilau Marketplace','Hukilau Marketplace Laie','文化中心門口，紀念品和小吃',null,null,21.6384,-157.9208],['North Shore Soap Factory','North Shore Soap Factory Waialua','手工香皂，要繞一點路',4.5,223,21.5739,-158.1243]],items:['玻里尼西亞文化中心 Polynesian Cultural Center','北岸吃蒜味蝦'],
+   eat:[['Giovanni’s Shrimp Truck','Giovanni\'s Shrimp Truck Kahuku','中午：北岸蒜味蝦',4.3,7917,21.6773,-157.9487],['Ted’s Bakery','Ted\'s Bakery Sunset Beach','巧克力椰子派',4.5,4738,21.6775,-158.0364],['Romy’s Kahuku Prawns','Romy\'s Kahuku Prawns','另一家蝦攤，評分較低',3.8,1603,21.6916,-157.974],['文化中心 Luau 晚餐秀','Polynesian Cultural Center Luau','晚餐加看表演，要先訂']]},
+  {d:16,shop:[['Waikele Premium Outlets','Waikele Premium Outlets','名牌 Outlet',null,null,21.4023,-158.0068]],items:[['上午：威基基海龜浮潛（暫定）','浮潛'],['下午：Waikele Premium Outlets','購物'],'最後一晚的晚餐'],note:'海龜浮潛還沒訂，1/16 有位，場次時間確定後再排。',
+   eat:[['Duke’s Waikiki','Duke\'s Waikiki','最後一晚，海灘邊看夕陽吃晚餐，建議訂位',4.4,19889,21.2769,-157.8279],['Hula Grill Waikiki','Hula Grill Waikiki','Duke’s 樓上，同樣看海',4.4,5397,21.2772,-157.8276],['Paia Fish Market Waikiki','Paia Fish Market Waikiki','輕鬆的海鮮晚餐',4.6,4777,21.2795,-157.8264],['Rainbow Drive-In','Rainbow Drive-In Honolulu','plate lunch，離住處近',4.3,8148,21.2759,-157.8146]]}
+ ]}
+];
+const post=[{d:17,items:['還車（早上 8 點前）','回程'],fl:'<b>台灣組</b>：HNL → HND 11:35a<br><b>西雅圖組</b>：HNL → SEA 12:29p',eat:[['Eggs ’n Things Saratoga','Eggs n Things Saratoga Waikiki','早餐鬆餅，開得早',4.2,4878,21.2813,-157.8312]]}];
+
+const stars=(r,n)=>r?`<em>★ ${r}${n?`（${n.toLocaleString('en-US')} 則評論）`:''}</em>`:'';
+const tg={'潛水':'#1a5fb4','浮潛':'#00a699','購物':'#c64600'};
+const it=i=>Array.isArray(i)?`<li><span class="ch" style="background:${tg[i[1]]}">${i[1]}</span>${esc(i[0])}</li>`:`<li>${esc(i)}</li>`;
+const buy=e=>e?`<div class="et">買什麼・紀念品（地圖上的紫色字母）</div><div class="eat buy">${e.map(([n,q,t,r,c,la],i)=>`<div><a href="${map(q)}" target="_blank" rel="noopener">${la?`<i class="fl2 sp">${'abcdefgh'[i]}</i>`:''}${esc(n)}</a><br>${stars(r,c)}<span>${esc(t)}</span></div>`).join('')}</div>`:'';
+const eat=e=>e?`<div class="et">吃什麼・左右滑動（地圖上的橘色字母）</div><div class="eat">${e.map(([n,q,t,r,c,la],i)=>`<div><a href="${map(q)}" target="_blank" rel="noopener">${la?`<i class="fl2">${'ABCDEFGH'[i]}</i>`:''}${esc(n)}</a><br>${stars(r,c)}<span>${esc(t)}</span></div>`).join('')}</div>`:'';
+const fcl=d=>{const r=fc.d[d];if(!r)return d>=6?`<div class="wxl"><b>天氣</b><span>還沒有預報，約出發前兩週才有；先看下面「天氣」的平常值</span></div>`:'';return `<div class="wxl"><b>天氣預報</b>${r.map(w=>`<span>${esc(w[0])} ${w[1]}–${w[2]}°C・${esc(w[4])}${w[3]==null?'':`・降雨 ${w[3]}%`}</span>`).join('')}</div>`};
+const card=(x,c)=>`<div class="day" id="d${x.d}"${c?` style="--c:${c}"`:''}><div class="d"><b>1/${x.d}</b><span>週${wd(x.d)}</span></div><div><ul>${x.items.map(it).join('')}</ul>${x.fl?`<div class="fl">航班：${x.fl}</div>`:''}${x.note?`<div class="note"><span class="tag">提醒</span>${esc(x.note)}</div>`:''}${x.fix?`<div class="note fix"><span class="tag">表格筆誤</span>${esc(x.fix)}</div>`:''}${fcl(x.d)}${route(x.d,x.eat,x.shop)}${eat(x.eat)}${buy(x.shop)}</div></div>`;
+
+document.getElementById('pre').innerHTML=pre.map(x=>card(x)).join('');
+document.getElementById('islands').innerHTML=islands.map(s=>`<section id="${s.id}" style="--c:${s.c}"><h2>${s.name}<small>${s.en}</small></h2><p class="sub">1/${s.days[0].d} – 1/${s.days[s.days.length-1].d}・${s.days.length} 天</p>
+<div class="base"><span class="k">住宿 Airbnb</span><b>${esc(s.stay)}</b><span>${esc(s.addr)}</span><span>租車：${esc(s.car)}</span><a class="btn" href="${map(s.addr)}" target="_blank" rel="noopener">在 Google 地圖打開</a></div>
+${s.days.map(x=>card(x,s.c)).join('')}</section>`).join('')+`<section id="end"><h2>回家</h2>${post.map(x=>card(x)).join('')}</section>`;
+
+{
+ const all=[...document.querySelectorAll('.rt svg')];
+ const mro=new ResizeObserver(es=>es.forEach(e=>fitMk(e.target)));all.forEach(v=>{fitMk(v);mro.observe(v)});
+ document.addEventListener('click',e=>{const b=e.target.closest('.zb button');if(!b)return;const svg=b.closest('.mapw').querySelector('svg');const z=+b.dataset.z;
+  if(!z){const o=svg.dataset.vb.split(' ').map(Number);setVb(svg,...o);return}
+  const v=VB(svg);const w=v.width*z,h=v.height*z;setVb(svg,v.x+(v.width-w)/2,v.y+(v.height-h)/2,w,h)});
+ let drag=null;
+ document.addEventListener('pointerdown',e=>{const svg=e.target.closest('.rt svg');if(!svg)return;{const v=VB(svg);drag={svg,x:e.clientX,y:e.clientY,v,ox:v.x,oy:v.y}};svg.setPointerCapture(e.pointerId)});
+ document.addEventListener('pointermove',e=>{if(!drag)return;const {svg,v}=drag;const k=v.width/svg.clientWidth;setVb(svg,drag.ox-(e.clientX-drag.x)*k,drag.oy-(e.clientY-drag.y)*k,v.width,v.height)});
+ document.addEventListener('pointerup',()=>{drag=null});document.addEventListener('pointercancel',()=>{drag=null});
+}
+const fl=[['1/4','TSA → HND','台灣組'],['1/6','HND → HNL，9:15a 抵達','台灣組'],['1/6','HNL → OGG，1:54p 抵達','台灣組'],['1/6','SEA → OGG，12:35p 抵達','西雅圖組'],['1/9','OGG → KOA，10:36a – 11:15a','全員'],['1/13','KOA → HNL，11:24a – 12:19p','全員'],['1/17','HNL → HND，11:35a','台灣組'],['1/17','HNL → SEA，12:29p','西雅圖組']];
+document.getElementById('fl').innerHTML=fl.map(f=>`<div class="day"><div class="d"><b>${f[0]}</b></div><div><b>${esc(f[1])}</b><div class="fl">${esc(f[2])}</div></div></div>`).join('');
+
+const ovFl={4:'TSA → HND',6:'抵達 OGG（兩組會合）',9:'OGG → KOA 10:36a',13:'KOA → HNL 11:24a',17:'HNL → HND 11:35a／HNL → SEA 12:29p'};
+const ovRows=[...pre.map(x=>({x,n:'東京',c:'var(--soft)',st:'—'})),{x:{d:5,items:['東京']},n:'東京',c:'var(--soft)',st:'—'},...islands.flatMap(s=>s.days.map(x=>({x,n:s.name,c:s.c,st:s.stay.replace(/（.*）/,'')}))),...post.map(x=>({x,n:'回家',c:'var(--soft)',st:'—'}))];
+document.getElementById('ovb').innerHTML=ovRows.map(({x,n,c,st})=>`<tr><td>${document.getElementById('d'+x.d)?`<a href="#d${x.d}">1/${x.d}</a>`:'1/'+x.d}<small>週${wd(x.d)}</small></td><td><span class="is"><i style="background:${c}"></i>${esc(n)}</span></td><td>${x.items.map(i=>esc(Array.isArray(i)?i[0]:i)).join('、')}${ovFl[x.d]?`<small>航班：${esc(ovFl[x.d])}</small>`:''}</td><td>${esc(st)}</td></tr>`).join('');
+document.getElementById('wx').innerHTML=wxd.map(([g,c,rows])=>`<h3 class="wh"><i style="background:${c}"></i>${g}</h3>`+rows.map(w=>`<div class="wr"><div><b>${esc(w[0])}</b><br><span class="sub">${esc(w[1])}</span></div><div class="bar"><div style="left:${pc(w[2])}%;width:${pc(w[3])-pc(w[2])}%"><span>${w[2]}°</span><span>${w[3]}°</span></div></div><small>${esc(w[4])}</small></div>`).join('')).join('');
+{const ds=Object.keys(fc.d).map(Number).sort((a,b)=>a-b);document.getElementById('fcu').textContent=fc.u?`（${fc.u} 更新）`:'';
+document.getElementById('fcb').innerHTML=ds.length?ds.flatMap(d=>fc.d[d].map((w,i)=>`<tr><td>${i?'':`1/${d}<small>週${wd(d)}</small>`}</td><td>${esc(w[0])}</td><td>${w[1]}–${w[2]}°C</td><td>${esc(w[4])}${w[3]==null?'<small>參考用，不準</small>':`<small>降雨 ${w[3]}%</small>`}</td></tr>`)).join(''):'<tr><td colspan="4">還沒有預報</td></tr>';}
+const td=[
+ {id:'haleakala',t:'哈雷阿卡拉日出入園票',d:'1/7 日出用。每台車一張，要搶。',when:'1/5（二）早上 7:00 夏威夷時間',alt:'＝ 美西 1/5 早上 9:00／日本 1/6 凌晨 2:00',u:'https://www.recreation.gov/ticket/253731/ticket/255',ul:'recreation.gov 訂票頁'},
+ {id:'hanauma',t:'恐龍灣入園預約（家人 1/14）',d:'1/14 浮潛用，名額很快就沒了。週一、週二休園。',when:'1/12（二）早上 7:00 夏威夷時間',alt:'＝ 美西 1/12 早上 9:00；那時在大島',u:'https://pros6.hnl.info/hanauma-bay',ul:'恐龍灣預約網站'},
+ {id:'mama',t:'Mama’s Fish House 訂位',d:'1/8 晚餐，越早越好。'},
+ {id:'konahonu',t:'Angel：Kona Honu Divers 上午兩潛',d:'1/10，7:45–12:45（暫定）。'},
+ {id:'manta',t:'Manta 夜間浮潛',d:'1/10 傍晚約 4:30，Angel＋爸爸。'},
+ {id:'waikikidive',t:'Angel：威基基上午潛水',d:'1/14（暫定）。'},
+ {id:'turtle',t:'威基基海龜浮潛（Groupon）',d:'1/16 上午，全家一起。'},
+ {id:'pcc',t:'玻里尼西亞文化中心＋Luau 晚餐秀',d:'1/15。'},
+ {id:'dukes',t:'Duke’s Waikiki 訂位',d:'1/16 最後一晚，看夕陽的位子要早訂。'},
+ {id:'car',t:'1/17 還車',d:'早上 8 點前還車，趕上午的班機。'}
+];
+let done={};try{done=JSON.parse(localStorage.getItem('hi-todo')||'{}')}catch(e){}
+const drawTd=()=>{const n=td.filter(x=>done[x.id]).length;document.getElementById('tdc').textContent=`已完成 ${n} / ${td.length}`;
+ document.getElementById('td').innerHTML=[...td.filter(x=>x.when),...td.filter(x=>!x.when)].map(x=>`<li class="${x.when?'hot':''}${done[x.id]?' ok':''}"><label><input type="checkbox" id="td-${x.id}" data-k="${x.id}"${done[x.id]?' checked':''}><span><b>${esc(x.t)}</b>${x.when?`<span class="when">${esc(x.when)}</span><small>${esc(x.alt)}</small>`:''}<small>${esc(x.d)}</small></span></label>${x.u?`<a class="maps" href="${x.u}" target="_blank" rel="noopener">${esc(x.ul)}</a>`:''}</li>`).join('')};
+drawTd();
+document.getElementById('td').addEventListener('change',e=>{const k=e.target.dataset.k;if(!k)return;done[k]=e.target.checked;try{localStorage.setItem('hi-todo',JSON.stringify(done))}catch(_){}drawTd()});
+
+const hst=new Date(Date.now()-10*3600e3);
+if(hst.getUTCFullYear()===2027&&hst.getUTCMonth()===0){const el=document.getElementById('d'+hst.getUTCDate());if(el){el.classList.add('today');el.scrollIntoView({block:'center'});}}
+
+const links=[...document.querySelectorAll('nav a')];
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))},{rootMargin:'-40% 0px -55% 0px'});
+['overview','maui','big-island','oahu','weather','flights','todo'].forEach(i=>io.observe(document.getElementById(i)));
+}
+</script>
+</body>
+</html>
