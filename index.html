@@ -91,6 +91,7 @@ footer{color:var(--soft);font-size:14px;text-align:center;padding:24px 16px 40px
 .ov td:first-child{font-weight:700;white-space:nowrap}
 .ov td small{display:block;color:var(--soft);font-size:13px}
 .ov a{text-decoration:none}
+.ov .ol{margin:0;padding-left:16px}.ov .ol li{margin:1px 0}.ov .ol li::marker{color:var(--soft)}
 .ov .is{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
 .ov .is i{width:8px;height:8px;border-radius:50%;flex:none}
 .ch{display:inline-block;color:#fff;font-size:12px;font-weight:700;border-radius:6px;padding:0 6px;margin-right:6px;vertical-align:1px}
@@ -275,7 +276,7 @@ document.getElementById('fl').innerHTML=fl.map(f=>`<div class="day"><div class="
 
 const ovFl={4:'TSA → HND',6:'抵達 OGG（兩組會合）',9:'OGG → KOA 10:36a',13:'KOA → HNL 11:24a',17:'HNL → HND 11:35a／HNL → SEA 12:29p'};
 const ovRows=[...pre.map(x=>({x,n:'東京',c:'var(--soft)',st:'—'})),{x:{d:5,items:['東京']},n:'東京',c:'var(--soft)',st:'—'},...islands.flatMap(s=>s.days.map(x=>({x,n:s.name,c:s.c,st:s.stay.replace(/（.*）/,'')}))),...post.map(x=>({x,n:'回家',c:'var(--soft)',st:'—'}))];
-document.getElementById('ovb').innerHTML=ovRows.map(({x,n,c,st})=>`<tr><td>${document.getElementById('d'+x.d)?`<a href="#d${x.d}">1/${x.d}</a>`:'1/'+x.d}<small>週${wd(x.d)}</small></td><td><span class="is"><i style="background:${c}"></i>${esc(n)}</span></td><td>${x.items.map(i=>esc(Array.isArray(i)?i[0]:i)).join('、')}${ovFl[x.d]?`<small>航班：${esc(ovFl[x.d])}</small>`:''}</td><td>${esc(st)}</td></tr>`).join('');
+document.getElementById('ovb').innerHTML=ovRows.map(({x,n,c,st})=>`<tr><td>${document.getElementById('d'+x.d)?`<a href="#d${x.d}">1/${x.d}</a>`:'1/'+x.d}<small>週${wd(x.d)}</small></td><td><span class="is"><i style="background:${c}"></i>${esc(n)}</span></td><td><ul class="ol">${x.items.map(i=>`<li>${esc(Array.isArray(i)?i[0]:i)}</li>`).join('')}</ul>${ovFl[x.d]?`<small>航班：${esc(ovFl[x.d])}</small>`:''}</td><td>${esc(st)}</td></tr>`).join('');
 document.getElementById('wx').innerHTML=wxd.map(([g,c,rows])=>`<h3 class="wh"><i style="background:${c}"></i>${g}</h3>`+rows.map(w=>`<div class="wr"><div><b>${esc(w[0])}</b><br><span class="sub">${esc(w[1])}</span></div><div class="bar"><div style="left:${pc(w[2])}%;width:${pc(w[3])-pc(w[2])}%"><span>${w[2]}°</span><span>${w[3]}°</span></div></div><small>${esc(w[4])}</small></div>`).join('')).join('');
 {const ds=Object.keys(fc.d).map(Number).sort((a,b)=>a-b);document.getElementById('fcu').textContent=fc.u?`（${fc.u} 更新）`:'';
 document.getElementById('fcb').innerHTML=ds.length?ds.flatMap(d=>fc.d[d].map((w,i)=>`<tr><td>${i?'':`1/${d}<small>週${wd(d)}</small>`}</td><td>${esc(w[0])}</td><td>${w[1]}–${w[2]}°C</td><td>${esc(w[4])}${w[3]==null?'<small>參考用，不準</small>':`<small>降雨 ${w[3]}%</small>`}</td></tr>`)).join(''):'<tr><td colspan="4">還沒有預報</td></tr>';}
